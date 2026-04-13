@@ -1,0 +1,6 @@
+masked_text,generated_summary,token_overlap_f1,keyword_coverage,quality_score_percent
+The customer reported a delay in delivery and is unhappy with support.,The customer is dissatisfied due to a delay in delivery and poor support received.,0.6153846153846153,0.3333333333333333,53.076923076923066
+User requested a refund because the product was damaged.,The user is seeking a refund due to receiving a damaged product.,0.39999999999999997,0.1111111111111111,31.33333333333333
+Customer says the issue is resolved and is satisfied with the service.,The customer reports that the issue has been resolved and expresses satisfaction with the service received.,0.5,0.2222222222222222,41.666666666666664
+Delivery was late and the customer is angry.,The customer is upset due to a late delivery.,0.47058823529411764,0.1111111111111111,36.27450980392157
+Support ticket is pending and awaiting response.,The support ticket is currently pending and awaiting a response.,0.8235294117647058,0.2222222222222222,64.31372549019608
